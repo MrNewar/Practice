@@ -1,0 +1,4 @@
+student,percentage
+Ram,52.500000
+Shyam,60.500000
+Gita,55.000000

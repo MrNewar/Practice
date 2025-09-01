@@ -1,0 +1,4 @@
+name,mark1,mark2
+Ram,50,55
+Shyam,44,77
+Gita,88,22
